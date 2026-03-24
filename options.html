@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>URL Visit Limiter Settings</title>
+    <link rel="stylesheet" href="options.css">
+</head>
+<body>
+
+    <h1>URL Visit Limiter Settings</h1>
+
+    <div id="rules-list">
+        <h2>Current Rules</h2>
+        <ul id="rules-ul">
+            <li class="rule-item-template" style="display: none;">
+                <div class="rule-details">
+                    <label class="toggle-switch">
+                        <input type="checkbox" class="enable-toggle">
+                        <span class="slider"></span>
+                    </label>
+                    <span class="pattern"></span>
+                    <span class="limit"></span>
+                    <span class="reset-times"></span>
+                    <span class="current-count"></span>
+                </div>
+                <div class="rule-actions">
+                    <button class="edit-button">Edit</button>
+                    <button class="delete-button">Delete</button>
+                </div>
+            </li>
+        </ul>
+         <p id="no-rules-message" style="display: none;">No rules defined yet.</p>
+    </div>
+
+    <hr>
+
+    <div id="add-edit-form">
+        <h2 id="form-title">Add New Rule</h2>
+        <input type="hidden" id="edit-rule-id">
+
+        <label for="pattern">URL Regex Pattern:</label>
+        <input type="text" id="pattern" placeholder="e.g., ^https?://(www\.)?youtube\.com/watch.*">
+        <small>Use JavaScript Regex format. Test carefully!</small>
+        <br><br>
+
+        <label for="limit">Visit Limit:</label>
+        <input type="number" id="limit" min="1" value="5">
+        <br><br>
+
+        <label for="reset-times">Reset Times (HH:MM, comma-separated):</label>
+        <input type="text" id="reset-times" placeholder="e.g., 06:00,18:00,23:59">
+        <small>24-hour format. Resets count to 0 at these times.</small>
+        <br><br>
+
+        <button id="save-rule-button">Save Rule</button>
+        <button id="cancel-edit-button" style="display: none;">Cancel Edit</button>
+        <p id="error-message" class="error"></p>
+    </div>
+
+    <script src="options.js"></script>
+</body>
+</html>

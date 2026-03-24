@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Access Blocked</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            text-align: center; 
+            padding: 50px; 
+            background-color: #fdf2f2; 
+            color: #333; 
+        }
+        .container { 
+            background: white; 
+            border: 1px solid #f5c2c7; 
+            padding: 30px; 
+            border-radius: 8px; 
+            display: inline-block; 
+            max-width: 80%; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05); 
+        }
+        h1 { 
+            color: #842029; 
+            margin-top: 0;
+        }
+        .info-box { 
+            background: #f8f9fa; 
+            padding: 15px; 
+            border-radius: 5px; 
+            margin: 20px 0; 
+            border: 1px solid #dee2e6; 
+            word-break: break-all; 
+            text-align: left; 
+        }
+        .label { 
+            font-weight: bold; 
+            color: #555; 
+            display: block; 
+            margin-bottom: 5px; 
+        }
+        .value { 
+            font-family: monospace; 
+            font-size: 1.1em; 
+            color: #d9534f; 
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Access Blocked</h1>
+        <p>You have reached the visit limit for this site.</p>
+        
+        <div class="info-box">
+            <span class="label">Matched Rule (Pattern):</span>
+            <span class="value" id="pattern-display">Loading...</span>
+        </div>
+
+        <div class="info-box">
+            <span class="label">Attempted URL:</span>
+            <span class="value" id="url-display">Loading...</span>
+        </div>
+
+        <p>Please wait for the limit to reset.</p>
+    </div>
+
+    <script src="blocked.js"></script>
+</body>
+</html>

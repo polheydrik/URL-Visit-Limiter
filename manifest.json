@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "URL Visit Limiter",
+  "version": "1.0",
+  "description": "Limit visits to specific URL patterns and block access after reaching the limit, with scheduled resets.",
+  "permissions": [
+    "storage",         
+    "webNavigation",   
+    "alarms",          
+    "tabs"             
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "action": {
+  },
+   "host_permissions": [
+    "<all_urls>"
+  ]
+}

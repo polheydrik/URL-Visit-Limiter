@@ -1,0 +1,145 @@
+body {
+    font-family: sans-serif;
+    padding: 20px;
+    min-width: 500px; 
+}
+
+h1, h2 {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+#rules-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+#rules-list li {
+    border: 1px solid #eee;
+    margin-bottom: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f9f9f9;
+}
+
+.rule-details {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap; 
+    gap: 10px; 
+}
+
+.rule-details span {
+    margin-right: 15px; 
+    font-size: 0.9em;
+    word-break: break-all; 
+}
+.rule-details .pattern { font-weight: bold; }
+.rule-details .current-count { color: #555; font-style: italic;}
+
+
+.rule-actions button {
+    margin-left: 5px;
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+#add-edit-form {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    background-color: #f0f0f0;
+}
+
+#add-edit-form label {
+    display: inline-block;
+    min-width: 200px; 
+    margin-bottom: 10px;
+}
+
+#add-edit-form input[type="text"],
+#add-edit-form input[type="number"] {
+    width: 300px; 
+    padding: 5px;
+    margin-bottom: 5px; 
+}
+
+#add-edit-form small {
+    display: block;
+    margin-left: 205px; 
+    font-size: 0.8em;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+#add-edit-form button {
+    padding: 8px 15px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+#cancel-edit-button {
+    background-color: #eee;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#no-rules-message {
+    font-style: italic;
+    color: #888;
+}
+
+
+
+.toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 44px; 
+    height: 24px; 
+    margin-right: 10px;
+}
+
+.toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+    border-radius: 24px; 
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px; 
+    width: 18px;  
+    left: 3px;    
+    bottom: 3px;  
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: #2196F3; /* blue when checked */
+}
+
+input:checked + .slider:before {
+    transform: translateX(20px);
+}
